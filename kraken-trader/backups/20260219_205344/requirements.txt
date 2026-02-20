@@ -1,0 +1,23 @@
+# KrakenAI Trader — Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# Kraken API
+requests>=2.31.0
+
+# Anthropic Claude API
+anthropic>=0.40.0
+
+# Technical indicators
+numpy>=1.24.0
+
+# Web framework for API server
+flask>=3.0.0
+
+# Firebase push notifications
+firebase-admin>=6.2.0
+
+# WebSocket for real-time data (future enhancement)
+websocket-client>=1.6.0
+
+# Scheduling
+schedule>=1.2.0

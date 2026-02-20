@@ -1,0 +1,13 @@
+kraken-env/
+kraken-trader/backend/venv/
+.cache/
+__pycache__/
+*.pyc
+*.zip
+*.tar.gz
+*.log
+*.db
+*.bak*
+.env
+full_code_dump.txt
+.env.save
